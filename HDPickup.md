@@ -130,3 +130,18 @@ The format of the entries below is `methodname, <returntype>;(<parametertype> pa
 ### `DrawHudStuff`
 `void`;
 `(<hdstatusbar> sb, <hdplayerpawn> hpl, <int> hdflags, <int> gzflags)`; Arbitrarily draws information to the HUD; called by `HDStatusBar.DrawItemHUDAdditions()`.
+# Definition Progress
+```
+Not Started  = -,
+In Progress  = ~,
+Finished     = X.
+Flags               X
+Properties          X
+Variables           X
+Methods             ~
+Overridden Methods  -
+Static Methods      -
+Virtual Methods     X
+Virtual GUI Methods X
+States              -
+```
