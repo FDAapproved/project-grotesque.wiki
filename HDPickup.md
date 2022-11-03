@@ -74,7 +74,7 @@ The layer this equipment is worn on. Used to prevent wearing multiple of items t
 `<int>`;
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
 # Variables
-The format of the entries below is variablename, <type>; Description.
+The format of the entries below is `variablename, <type>; Description`.
 ## `HDPickupFlags`
 `<int>`;
 Holds the boolean values of each flagdef (see definitions above).
