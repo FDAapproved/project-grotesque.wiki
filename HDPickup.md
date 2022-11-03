@@ -120,7 +120,7 @@ The format of the entries below is `methodname, <returntype>;(<parametertype> pa
 ## GUI Virtual Methods
 ### `getsbarnum`
 `int`;
-`(<int> flags=0)`; Returns -1000000 by default; called by `HDStatusBar`.
+`(<int> flags=0)`; Returns -1000000 by default; called by `HDStatusBar` for the inventory display.
 ### `DisplayAmount`
 `int`;
 `(void)`; Returns `amount` by default.
