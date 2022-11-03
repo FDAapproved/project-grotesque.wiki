@@ -32,7 +32,6 @@ hdpickup.wornlayer       (0),
 hdpickup.overlaypriority (0).
 ```
 # Flags
-The format of the following entries is `flagname (default)`.
 ## `DropTranslation`
 Whether or not this pickup will inherit the player's [translation](https://zdoom.org/wiki/Translation) string.
 ## `FitsInBackpack`
@@ -58,14 +57,18 @@ Coverage flag for wearables.
 ## `NoRandomBackpackSpawn`
 Prevents an item from appearing in wild HDBackpack spawns.
 # Properties
-The format of the following entries is `<type>variablename:propertyname`.
-## `<double>bulk:bulk`
+## `bulk:bulk`
+<double>,
 The bulk value per one of this pickup.
-## `<int>maxunitamount:maxunitamount`
+## `maxunitamount:maxunitamount`
+<int>,
 The maximum amount of this item a pickup can hold.
-## `<string>refid:refid`
+## `refid:refid`
+<string>,
 The unique, 3 character string used for this item by loadout strings.
-## `<int>wornlayer:wornlayer`
+## `wornlayer:wornlayer`
+<int>,
 The layer this equipment is worn on. Used to prevent wearing multiple of items that take up the same space, like armor.
-## `<int>overlaypriority:overlaypriority`
+## `overlaypriority:overlaypriority`
+<int>,
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
