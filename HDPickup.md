@@ -72,3 +72,14 @@ The layer this equipment is worn on. Used to prevent wearing multiple of items t
 ## `overlaypriority:overlaypriority`
 `<int>`,
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
+# Variables
+## `HDPickupFlags`
+`<int>`,
+Holds the boolean values of each flagdef (see definitions above).
+## `picktarget`
+`<actor>`,
+The actor picking this pickup up.
+## `itemsthatusethis`
+`<array<string>>`,
+List of items that 'use' this actor. HD uses this list to perform functions like purgeuselessammo.
+# Methods
