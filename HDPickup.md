@@ -16,33 +16,33 @@ States              -
 
 The following `CustomInventory` flags and default values are set by `HDPickup`:
 ```
-Solid                     (+True),
-inventory.invbar          (+True),
-inventory.persistentpower (+True),
-inventory.interhubamount  (int.MAX),
-inventory.maxamount       (1000),
-inventory.pickupsound     ("weapons/pocket"),
-radius,                   (8)
-height,                   (10)
-scale,                    (0.8)
-noblockmonst              (+True),
-notrigger                 (+True),
-dontgib                   (+True).
+solid                     +True,
+inventory.invbar          +True,
+inventory.persistentpower +True,
+inventory.interhubamount  int.MAX,
+inventory.maxamount       1000,
+inventory.pickupsound     "weapons/pocket",
+radius,                   8
+height,                   10
+scale,                    0.8
+noblockmonst              +True,
+notrigger                 +True,
+dontgib                   +True.
 ```
 
 The following `HDPickup` flags and default values are set by `HDPickup`:
 ```
-hdpickup.droptranslation (+True),
-hdpickup.multipickup     (-False),
-hdpickup.fitsinbackpack  (+True),
-hdpickup.cheatnogive     (-False),
-hdpickup.isbeingpickedup (-False),
-hdpickup.bodycoverage    (+True),
-hdpickup.bulk            (0),
-hdpickup.refid           (""),
-hdpickup.maxunitamount   (1),
-hdpickup.wornlayer       (0),
-hdpickup.overlaypriority (0).
+hdpickup.droptranslation +True,
+hdpickup.multipickup     -False,
+hdpickup.fitsinbackpack  +True,
+hdpickup.cheatnogive     -False,
+hdpickup.isbeingpickedup -False,
+hdpickup.bodycoverage    +True,
+hdpickup.bulk            0,
+hdpickup.refid           "",
+hdpickup.maxunitamount   1,
+hdpickup.wornlayer       0,
+hdpickup.overlaypriority 0.
 ```
 # Flags
 ## `DropTranslation`
