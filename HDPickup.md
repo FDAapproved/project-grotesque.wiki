@@ -47,7 +47,7 @@ Whether or not an item appears in the magazine manager.
 ## `NotInPockets`
 Flag used for calculating pocketspace; when true, an item is excluded from `HDPickup.PocketSpaceTaken()`'s result.
 ## `NeverShowInPickupManager`
-Prevents an item from being shown in your pickup manager. 
+Whether this item is not allowed to appear in the pickup manager. 
 ## `FullCoverage`
 Coverage flag for wearables.
 ## `BodyCoverage`
@@ -83,3 +83,7 @@ The actor picking this pickup up.
 `<array<string>>`,
 List of items that 'use' this actor. HD uses this list to perform functions like purgeuselessammo.
 # Methods
+## Virtual Methods
+### Consolidate
+`void`;
+`(void)`; Called when changing maps.
