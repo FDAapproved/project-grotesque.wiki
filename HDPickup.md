@@ -57,33 +57,36 @@ Coverage flag for wearables.
 ## `NoRandomBackpackSpawn`
 Prevents an item from appearing in wild HDBackpack spawns.
 # Properties
+The format of the entries below is `variablename:propertyname, <type>; Description.`
 ## `bulk:bulk`
-`<double>`,
+`<double>`;
 The bulk value per one of this pickup.
 ## `maxunitamount:maxunitamount`
-`<int>`,
+`<int>`;
 The maximum amount of this item a pickup can hold.
 ## `refid:refid`
-`<string>`,
+`<string>`;
 The unique, 3 character string used for this item by loadout strings.
 ## `wornlayer:wornlayer`
-`<int>`,
+`<int>`;
 The layer this equipment is worn on. Used to prevent wearing multiple of items that take up the same space, like armor.
 ## `overlaypriority:overlaypriority`
-`<int>`,
+`<int>`;
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
 # Variables
+The format of the entries below is variablename, <type>; Description.
 ## `HDPickupFlags`
-`<int>`,
+`<int>`;
 Holds the boolean values of each flagdef (see definitions above).
 ## `picktarget`
-`<actor>`,
+`<actor>`;
 The actor picking this pickup up.
 ## `itemsthatusethis`
-`<array<string>>`,
+`<array<string>>`;
 List of items that 'use' this actor. HD uses this list to perform functions like purgeuselessammo.
 # Methods
+The format of the entries below is `methodname, <returntype>;(parameters); Description.`
 ## Virtual Methods
-### Consolidate
+### `Consolidate`
 `void`;
 `(void)`; Called when changing maps.
