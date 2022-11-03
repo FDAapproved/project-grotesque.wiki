@@ -1,18 +1,33 @@
 # Preface
-`HDPickup` is a base class used by items that can be, as the name implies, picked up by the player. `HDPickup` inherits from the GZDoom class [`CustomInventory`](https://zdoom.org/wiki/Classes:CustomInventory). The following CustomInventory flags and default values are set:
+`HDPickup` is a base class used by items that can be, as the name implies, picked up by the player. `HDPickup` inherits from the GZDoom class [`CustomInventory`](https://zdoom.org/wiki/Classes:CustomInventory).
+The following `CustomInventory` flags and default values are set by `HDPickup`:
 ```
-Solid                     (True),
-inventory.invbar          (True),
-inventory.persistentpower (True),
+Solid                     (+True),
+inventory.invbar          (+True),
+inventory.persistentpower (+True),
 inventory.interhubamount  (int.MAX),
 inventory.maxamount       (1000),
-inventory.pickupsound     "weapons/pocket",
-radius,                   8
-height,                   10
-scale,                    0.8
-noblockmonst              (True),
-notrigger                 (True),
-dontgib                   (True),
+inventory.pickupsound     ("weapons/pocket"),
+radius,                   (8)
+height,                   (10)
+scale,                    (0.8)
+noblockmonst              (+True),
+notrigger                 (+True),
+dontgib                   (+True).
+```
+The following `HDPickup` flags and default values are set by `HDPickup`:
+```
+hdpickup.droptranslation (+True),
+hdpickup.multipickup     (-False),
+hdpickup.fitsinbackpack  (+True),
+hdpickup.cheatnogive     (-False),
+hdpickup.isbeingpickedup (-False),
+hdpickup.bodycoverage    (+True),
+hdpickup.bulk            (0),
+hdpickup.refid           (""),
+hdpickup.maxunitamount   (1),
+hdpickup.wornlayer       (0),
+hdpickup.overlaypriority (0).
 ```
 # Flags
 The format of the following entries is `flagname (default)`.
