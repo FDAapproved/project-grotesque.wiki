@@ -58,17 +58,17 @@ Coverage flag for wearables.
 Prevents an item from appearing in wild HDBackpack spawns.
 # Properties
 ## `bulk:bulk`
-<double>,
+`<double>`,
 The bulk value per one of this pickup.
 ## `maxunitamount:maxunitamount`
-<int>,
+`<int>`,
 The maximum amount of this item a pickup can hold.
 ## `refid:refid`
-<string>,
+`<string>`,
 The unique, 3 character string used for this item by loadout strings.
 ## `wornlayer:wornlayer`
-<int>,
+`<int>`,
 The layer this equipment is worn on. Used to prevent wearing multiple of items that take up the same space, like armor.
 ## `overlaypriority:overlaypriority`
-<int>,
+`<int>`,
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
