@@ -1,5 +1,6 @@
 # Preface
 `HDPickup` is a base class used by items that can be, as the name implies, picked up by the player. `HDPickup` inherits from the GZDoom class [`CustomInventory`](https://zdoom.org/wiki/Classes:CustomInventory).
+
 The following `CustomInventory` flags and default values are set by `HDPickup`:
 ```
 Solid                     (+True),
@@ -15,6 +16,7 @@ noblockmonst              (+True),
 notrigger                 (+True),
 dontgib                   (+True).
 ```
+
 The following `HDPickup` flags and default values are set by `HDPickup`:
 ```
 hdpickup.droptranslation (+True),
