@@ -1,5 +1,19 @@
 # Preface
-`HDPickup` is a base class used by items that can be, as the name implies, picked up by the player. `HDPickup` inherits from the GZDoom class [`CustomInventory`](https://zdoom.org/wiki/Classes:CustomInventory).
+`HDPickup` is a base class used by items that can be, as the name implies, picked up by the player. `HDPickup` inherits from the GZDoom class [`CustomInventory`](https://zdoom.org/wiki/Classes:CustomInventory). The following CustomInventory flags and default values are set:
+```
+Solid                     (True),
+inventory.invbar          (True),
+inventory.persistentpower (True),
+inventory.interhubamount  (int.MAX),
+inventory.maxamount       (1000),
+inventory.pickupsound     "weapons/pocket",
+radius,                   8
+height,                   10
+scale,                    0.8
+noblockmonst              (True),
+notrigger                 (True),
+dontgib                   (True),
+```
 # Flags
 The format of the following entries is `flagname (default)`.
 ## `DropTranslation (True)`
@@ -37,4 +51,4 @@ The unique, 3 character string used for this item by loadout strings.
 ## `<int>wornlayer:wornlayer (0)`
 The layer this equipment is worn on. Used to prevent wearing multiple of items that take up the same space, like armor.
 ## `<int>overlaypriority:overlaypriority (0)`
-Flag used when attaching wearables to an owner in tandem with HDPlayerpawn.
+Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
