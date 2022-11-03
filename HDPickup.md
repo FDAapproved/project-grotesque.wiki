@@ -85,8 +85,48 @@ The actor picking this pickup up.
 `<array<string>>`;
 List of items that 'use' this actor. HD uses this list to perform functions like purgeuselessammo.
 # Methods
-The format of the entries below is `methodname, <returntype>;(parameters); Description.`
+The format of the entries below is `methodname, <returntype>;(<parametertype> parametername, ...); Description.` The keyword `void` is used to denote a lack of a return value or a lack of parameters.
 ## Virtual Methods
 ### `Consolidate`
 `void`;
 `(void)`; Called when changing maps.
+### `OnGrab`
+`bool`;
+`(<actor> grabber)`; Called when a grabbing actor grabs, but before the pickup is pulled.
+### `BeforePockets`
+`bool`;
+`(<actor> other)`; When the item is taken, but just before inventory checks.
+### `getbulk`
+`double`;
+`(void)`; Returns the bulk of this item. Default is `amount` * bulk.
+### `RestrictSpeed`
+`double`;
+`(<double> speedcap)`; Caps the player's max speed, used by wearables.
+### `actualpickup`
+`void`;
+`(<actor> other, <bool> silent=false)`; Actually picks items up. `Silent` determines if a pickup message is logged and a pickup sound is played.
+### `SplitPickup`
+`void`;
+`(void)`; Splits one pickup into multiple; uses `amount` compared against `maxunitamount`. 
+### `loadoutconfigure`
+`void`;
+`(<string> input)`; Parses what would be the amount string of a pickup (text after the `refid` in a loadout string). 
+### `GetItemsThatUseThis`
+`void`;
+`(void)`; For initializing the `itemsthatusethis` array.
+### `IsUsed`
+`bool`;
+`(void)`; Returns True by default. For determining whether or not an item is used.
+## GUI Virtual Methods
+### `getsbarnum`
+`int`;
+`(<int> flags=0)`; Returns -1000000 by default; called by `HDStatusBar`.
+### `DisplayAmount`
+`int`;
+`(void)`; Returns `amount` by default.
+### `DisplayOverlay`
+`void`;
+`(<hdstatusbar> sb, <hdplayerpawn> hpl)`; Displays an arbitrary GUI overlay; used by wearables.
+### `DrawHudStuff`
+`void`;
+`(<hdstatusbar> sb, <hdplayerpawn> hpl, <int> hdflags, <int> gzflags)`; Arbitrarily draws information to the HUD; called by `HDStatusBar.DrawItemHUDAdditions()`.
