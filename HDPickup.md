@@ -33,39 +33,39 @@ hdpickup.overlaypriority (0).
 ```
 # Flags
 The format of the following entries is `flagname (default)`.
-## `DropTranslation (True)`
+## `DropTranslation`
 Whether or not this pickup will inherit the player's [translation](https://zdoom.org/wiki/Translation) string.
-## `FitsInBackpack (True)`
+## `FitsInBackpack`
 Whether or not this pickup can be placed into an `HDBackpack`.
-## `MultiPickup (False)`
+## `MultiPickup`
 Whether or not this pickup can be picked up in bulk by holding [USE]. The type `HDWeapon` behaves as though this flag is always set to false. 
-## `IsBeingPickedUp (False)`
+## `IsBeingPickedUp`
 Read and set by `GrabThinker`, prevents redundantly executing `GrabThinker.Grab()` multiple times. 
-## `CheatNoGive (False)`
+## `CheatNoGive`
 Prevents an item from being given to the player or appearing in the loadout editor.
-## `MustShowInMagManager (False)`
+## `MustShowInMagManager`
 Whether or not an item appears in the magazine manager. 
-## `NotInPockets (False)`
+## `NotInPockets`
 Flag used for calculating pocketspace; when true, an item is excluded from `HDPickup.PocketSpaceTaken()`'s result.
-## `NeverShowInPickupManager (False)`
+## `NeverShowInPickupManager`
 Prevents an item from being shown in your pickup manager. 
-## `FullCoverage (False)`
+## `FullCoverage`
 Coverage flag for wearables.
-## `BodyCoverage (False)`
+## `BodyCoverage`
 Coverage flag for wearables.
-## `FaceCoverage (False)`
+## `FaceCoverage`
 Coverage flag for wearables.
-## `NoRandomBackpackSpawn (False)`
+## `NoRandomBackpackSpawn`
 Prevents an item from appearing in wild HDBackpack spawns.
 # Properties
-The format of the following entries is `<type>variablename:propertyname (default)`.
-## `<double>bulk:bulk (0)`
+The format of the following entries is `<type>variablename:propertyname`.
+## `<double>bulk:bulk`
 The bulk value per one of this pickup.
-## `<int>maxunitamount:maxunitamount (1)`
+## `<int>maxunitamount:maxunitamount`
 The maximum amount of this item a pickup can hold.
-## `<string>refid:refid ("")`
+## `<string>refid:refid`
 The unique, 3 character string used for this item by loadout strings.
-## `<int>wornlayer:wornlayer (0)`
+## `<int>wornlayer:wornlayer`
 The layer this equipment is worn on. Used to prevent wearing multiple of items that take up the same space, like armor.
-## `<int>overlaypriority:overlaypriority (0)`
+## `<int>overlaypriority:overlaypriority`
 Flag used when attaching wearables to an owner in tandem with `HDPlayerpawn`.
