@@ -3,11 +3,12 @@
 Flags               X
 Properties          X
 Variables           X
+Defaults            X
 Methods             ~
 Overridden Methods  -
 Static Methods      -
 Virtual Methods     X
-Virtual GUI Methods X
+Virtual UI Methods  X
 States              -
 ```
 # Preface
@@ -129,7 +130,7 @@ The format of the entries below is `methodname, <returntype>;(<parametertype> pa
 ### `IsUsed`
 `bool`;
 `(void)`; Returns True by default. For determining whether or not an item is used.
-## GUI Virtual Methods
+## Virtual UI Methods
 ### `getsbarnum`
 `int`;
 `(<int> flags=0)`; Returns -1000000 by default; called by `HDStatusBar` for the inventory display.
